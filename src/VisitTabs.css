@@ -1,0 +1,129 @@
+.visit-tabs {
+  width: 100%;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.visit-tabs__list {
+  display: flex;
+}
+
+.visit-tabs__tab {
+  flex: 1;
+  padding: 0.75rem 0.5rem;
+  border: 0.125rem solid var(--color-brown);
+  border-bottom: none;
+  background-color: var(--color-white);
+  color: var(--color-brown-dark);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.visit-tabs__tab:first-child {
+  border-radius: 0.5rem 0 0 0;
+}
+
+.visit-tabs__tab:last-child {
+  border-radius: 0 0.5rem 0 0;
+}
+
+.visit-tabs__tab + .visit-tabs__tab {
+  border-left: none;
+}
+
+.visit-tabs__tab:hover {
+  background-color: var(--color-brown-light);
+}
+
+.visit-tabs__tab--active,
+.visit-tabs__tab--active:hover {
+  background-color: var(--color-brown-dark);
+  color: var(--color-white);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.visit-tabs__panel {
+  padding: 1.5rem 0.75rem;
+  border: 0.125rem solid var(--color-brown);
+  border-radius: 0 0 1rem 1rem;
+  background-color: var(--color-white);
+  text-align: center;
+}
+
+.visit-tabs__heading {
+  margin: 0 0 1rem;
+  color: var(--color-brown-dark);
+  font-size: 1.5rem;
+}
+
+.visit-tabs__text {
+  margin: 0 0 1rem;
+}
+
+.visit-tabs__text--left {
+  max-width: 40rem;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+}
+
+.visit-tabs__table {
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.visit-tabs__table th,
+.visit-tabs__table td {
+  padding: 0.75rem 0.5rem;
+}
+
+.visit-tabs__table thead th {
+  border-bottom: 0.125rem solid var(--color-brown);
+  color: var(--color-brown-dark);
+}
+
+.visit-tabs__table tbody tr:nth-child(even) {
+  background-color: var(--color-brown-light);
+}
+
+.visit-tabs__address {
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.visit-tabs__link {
+  color: var(--color-brown-dark);
+  font-weight: bold;
+}
+
+.visit-tabs__list-items {
+  display: inline-block;
+  margin: 0;
+  padding-left: 1.25rem;
+  text-align: left;
+  line-height: 1.6;
+}
+
+@media (min-width: 48rem) {
+  .visit-tabs__panel {
+    padding: 2rem;
+  }
+
+  .visit-tabs__table th,
+  .visit-tabs__table td {
+    padding: 0.75rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .visit-tabs__tab {
+    transition: background-color 0.2s ease;
+  }
+}

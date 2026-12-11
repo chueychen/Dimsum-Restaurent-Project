@@ -1,0 +1,48 @@
+:root {
+  --color-brown: #8b6b4a;
+  --color-brown-dark: #6f5439;
+  --color-brown-light: #f3ebe1;
+  --color-white: #ffffff;
+  --color-cream: #fbf7f1;
+  --color-text: #000000;
+  --color-muted: #555555;
+  --color-focus: #6f5439;
+  --color-error: #b3261e;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 0.1875rem solid var(--color-focus);
+  outline-offset: 0.125rem;
+}

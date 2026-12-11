@@ -1,0 +1,77 @@
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.reservation-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.reservation-form__label {
+  font-weight: bold;
+}
+
+.reservation-form__hint {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.reservation-form__input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.625rem 0.75rem;
+  border: 0.0625rem solid var(--color-muted);
+  border-radius: 0.375rem;
+  background-color: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.reservation-form__input:hover {
+  border-color: var(--color-brown);
+}
+
+.reservation-form__input--invalid,
+.reservation-form__input--invalid:hover {
+  border: 0.125rem solid var(--color-error);
+}
+
+.reservation-form__input--textarea {
+  resize: vertical;
+}
+
+.reservation-form__error {
+  min-height: 1.3rem;
+  margin: 0;
+  color: var(--color-error);
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.reservation-form__submit {
+  align-self: center;
+  min-height: 2.75rem;
+  margin-top: 0.5rem;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: var(--color-brown);
+  color: var(--color-white);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.reservation-form__submit:hover {
+  background-color: var(--color-brown-dark);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reservation-form__submit {
+    transition: background-color 0.2s ease;
+  }
+}

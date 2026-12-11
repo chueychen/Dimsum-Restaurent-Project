@@ -1,0 +1,52 @@
+Image Sources and Licenses
+
+Photographs
+All dish photographs in this project are original photographs taken by me, Chaoyi Chen.
+License: Copyright (c) 2026 Chaoyi Chen. All Rights Reserved. Used with my own permission.
+
+Home Page Hero Image
+src/assets/hero-image.jpg
+A collage made by me from eight of my own dish photographs.
+
+Steamed
+src/assets/har-gow.jpg
+src/assets/siu-mai.jpg
+src/assets/sea-urchin-squid-ink-dumpling.jpg
+src/assets/steamed-chicken-feet.jpg
+src/assets/steamed-spare-ribs.jpg
+src/assets/crab-meat-dumpling.jpg
+
+Buns
+src/assets/char-siu-bao.jpg
+src/assets/baked-custard-bun.jpg
+src/assets/piggy-lava-bun.jpg
+src/assets/chinese-sausage-bun.jpg
+src/assets/turtle-pineapple-bun.jpg
+
+Congee and Noodles
+src/assets/beef-rice-noodle-roll.jpg
+src/assets/char-siu-rice-noodle-roll.jpg
+src/assets/seafood-congee.jpg
+src/assets/pork-liver-congee.jpg
+src/assets/dry-fried-beef-ho-fun.jpg
+src/assets/wok-fried-beef-rice-roll.jpg
+
+Fried
+src/assets/turnip-cake.jpg
+src/assets/pan-fried-pork-bun.jpg
+src/assets/taro-cake.jpg
+src/assets/fried-shrimp-ball.jpg
+src/assets/fried-dough-stick.jpg
+
+Desserts
+src/assets/egg-tart.jpg
+src/assets/durian-pastry.jpg
+src/assets/snow-pear-sweet-soup.jpg
+src/assets/taro-mochi-sweet-soup.jpg
+src/assets/fried-lychee-ball.jpg
+src/assets/red-bean-egg-yolk-pastry.jpg
+
+Icon
+public/favicon.svg
+Original teapot icon drawn in SVG code from basic shapes.
+No third-party assets were used.
