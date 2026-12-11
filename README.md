@@ -8,7 +8,7 @@ Created by Chaoyi Chen for Northeastern University INFO6150 Web Design and User 
 
 ## Live Site
 
-GITHUB_PAGES_URL
+https://chueychen.github.io/dimsum-restaurant-project/
 
 ## Running the Project
 
